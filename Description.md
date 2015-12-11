@@ -5,5 +5,5 @@ FiiZ drinks is a small soda shop chain in northern Utah. They sell sodas with cu
 
 SPF Creations is a web app to channel that creativity. It allows a person to share his or her most creative creations on the web.  
 
-**What does it do?
-SPF Creations pulls a menu from the FiiZ bountiful store. 
+##What does it do?
+SPF Creations pulls a menu from the FiiZ bountiful store. With that menu, a user look up the ingredients for his or her favourite drink and share it over social media. 
